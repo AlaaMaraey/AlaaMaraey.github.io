@@ -1,1 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A.B. Maraey — Interactive Android Labs &amp; Games</title>
+  <style>
+    :root { --bg: #0b1020; --card: #131a30; --text: #e6ecf8; --muted: #9aa7c2; --accent: #38bdf8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+    h1 { margin: 0 0 8px; font-size: 2rem; }
+    p.lead { color: var(--muted); margin-top: 0; }
+    .card { background: var(--card); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 20px 24px; margin: 20px 0; }
+    h2 { margin-top: 0; font-size: 1.15rem; color: var(--accent); }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.08); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>A.B. Maraey</h1>
+    <p class="lead">Independent Android developer building interactive engineering labs and physics-driven mobile games.</p>
 
+    <section class="card">
+      <h2>Interactive Engineering &amp; Physics Labs</h2>
+      <ul>
+        <li><strong>FieldLab</strong> — Interactive Electromagnetism Explorer</li>
+        <li><strong>WaveForge</strong> — Signals, Filters &amp; Fourier Lab</li>
+        <li><strong>LoopLab</strong> — Control Systems &amp; PID Explorer</li>
+        <li><strong>PhaseLab</strong> — Three-Phase AC &amp; Electric Machines Explorer</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Physics &amp; Arcade Games</h2>
+      <ul>
+        <li><strong>OrbitDrift</strong> — Orbital Slingshot Physics Puzzle</li>
+        <li><strong>AtomDrop</strong> — Physics Drop-and-Merge Puzzle</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Support &amp; Legal</h2>
+      <p>Questions, bug reports, or feedback: <a href="mailto:alaa252596@gmail.com">alaa252596@gmail.com</a></p>
+      <p><a href="./privacy.html">Privacy Policy</a></p>
+    </section>
+
+    <footer>&copy; 2026 A.B. Maraey. All rights reserved.</footer>
+  </main>
+</body>
+</html>
