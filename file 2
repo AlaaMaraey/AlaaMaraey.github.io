@@ -1,1 +1,54 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — A.B. Maraey</title>
+  <style>
+    :root { --bg: #0b1020; --card: #131a30; --text: #e6ecf8; --muted: #9aa7c2; --accent: #38bdf8; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 780px; margin: 0 auto; padding: 44px 20px; }
+    h1 { margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 28px; }
+    h2 { color: var(--accent); margin-top: 28px; font-size: 1.15rem; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Developer: A.B. Maraey &middot; Effective Date: December 19, 2026</div>
+
+    <p>This Privacy Policy applies to all Android applications and games published on Google Play by <strong>A.B. Maraey</strong> ("we", "us", or "our"), including our interactive educational labs and mobile games.</p>
+
+    <h2>1. Information We Collect Directly</h2>
+    <p>Our apps do not require user accounts, logins, or registration, and we do not directly collect or store your name, email address, contacts, photos, or personal files on our own servers. App preferences, progress, high scores, and unlocks are stored locally on your device.</p>
+
+    <h2>2. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+    <p>Our free apps display advertisements served by <strong>Google AdMob</strong> and manage privacy consent through Google's <strong>User Messaging Platform (UMP)</strong>. To serve, personalize (where consented), measure, and protect ads from fraud, Google and its advertising partners may automatically collect and process certain device and usage data, including:</p>
+    <ul>
+      <li>Device or other identifiers (such as the Android Advertising ID)</li>
+      <li>Approximate location (derived from IP address)</li>
+      <li>App interactions, ad performance metrics, and crash/diagnostic data</li>
+    </ul>
+    <p>For details on how Google handles data, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p>
+
+    <h2>3. Your Privacy Choices &amp; Consent</h2>
+    <ul>
+      <li><strong>In-App Consent:</strong> Users in regions where consent is required (including the EEA, UK, and applicable US states) are shown a consent prompt on launch and can update their preferences at any time via <em>Settings / Pause &rarr; Privacy &amp; Ad Choices</em>.</li>
+      <li><strong>Android Device Controls:</strong> You can reset or delete your Android Advertising ID at any time in your device's <em>Settings &rarr; Google &rarr; Ads</em>.</li>
+    </ul>
+
+    <h2>4. Children's Privacy</h2>
+    <p>Our apps are intended for general audiences (ages 13 and older) and are not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data to us, please contact us so we can address it promptly.</p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated effective date.</p>
+
+    <h2>6. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:alaa252596@gmail.com">alaa252596@gmail.com</a>.</p>
+    <p><a href="./">&larr; Back to Home</a></p>
+  </main>
+</body>
+</html>
